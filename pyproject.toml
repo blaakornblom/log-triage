@@ -1,0 +1,16 @@
+[project]
+name = "log-triage"
+version = "0.1.0"
+description = "Parse auth logs, run detection rules, build a timeline and a triage report."
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+log-triage = "log_triage.cli:main"
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["log_triage"]

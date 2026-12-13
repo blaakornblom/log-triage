@@ -1,0 +1,18 @@
+{
+  "bruteforce_users": [
+    "jon@fyrirtaeki.is"
+  ],
+  "spray_ips": [
+    "203.0.113.77"
+  ],
+  "spray_compromised_users": [
+    "gudrun@fyrirtaeki.is"
+  ],
+  "success_after_failures_users": [
+    "bjorn@fyrirtaeki.is"
+  ],
+  "impossible_travel_users": [
+    "anna@fyrirtaeki.is"
+  ],
+  "ssh_top_attacker": "198.51.100.23"
+}

@@ -1,7 +1,7 @@
 # log-triage report
 
 Sources: `signins.csv`, `auth.log`, `win_events.csv`
-Timeline events: 402  |  Alerts: 4
+Timeline events: 388  |  Alerts: 4
 
 ## Summary
 
@@ -144,19 +144,11 @@ Context (+/- 15 min, other sources included):
 
 ```
 2026-12-07 02:14:00  win:4625  Administrator: Logon type 10 (RDP) from 203.0.113.50, bad password
-2026-12-07 02:14:00  win:4625  Administrator: Logon type 10 (RDP) from 203.0.113.50, bad password
-2026-12-07 02:14:08  win:4625  Administrator: Logon type 10 (RDP) from 203.0.113.50, bad password
 2026-12-07 02:14:08  win:4625  Administrator: Logon type 10 (RDP) from 203.0.113.50, bad password
 2026-12-07 02:14:16  win:4625  Administrator: Logon type 10 (RDP) from 203.0.113.50, bad password
-2026-12-07 02:14:16  win:4625  Administrator: Logon type 10 (RDP) from 203.0.113.50, bad password
-2026-12-07 02:14:24  win:4625  Administrator: Logon type 10 (RDP) from 203.0.113.50, bad password
 2026-12-07 02:14:24  win:4625  Administrator: Logon type 10 (RDP) from 203.0.113.50, bad password
 2026-12-07 02:14:32  win:4625  Administrator: Logon type 10 (RDP) from 203.0.113.50, bad password
-2026-12-07 02:14:32  win:4625  Administrator: Logon type 10 (RDP) from 203.0.113.50, bad password
-2026-12-07 02:17:40  win:4720  Administrator: User account created: backup_adm
 2026-12-07 02:17:40  win:4720  Administrator: User account created: backup_adm
 2026-12-07 02:18:00  win:4732  Administrator: backup_adm added to Administrators
-2026-12-07 02:18:00  win:4732  Administrator: backup_adm added to Administrators
-2026-12-07 02:23:40  win:1102  Administrator: The audit log was cleared
 2026-12-07 02:23:40  win:1102  Administrator: The audit log was cleared
 ```

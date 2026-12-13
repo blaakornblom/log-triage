@@ -14,7 +14,7 @@ python -m log_triage --signins sample_data/signins.csv \
 ```
 
 ```
-4 alerts, 402 timeline events -> report.md
+4 alerts, 388 timeline events -> report.md
   [high  ] Impossible travel        anna@fyrirtaeki.is
   [high  ] Password spray           203.0.113.77
   [high  ] Success after failures   bjorn@fyrirtaeki.is

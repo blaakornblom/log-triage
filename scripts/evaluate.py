@@ -50,7 +50,7 @@ def main():
     predicted = detect_bruteforce(events, 3)
     actual = set(labels['bruteforce_users'])
     precision, recall = precision_recall(predicted, actual)
-    print(f"precision, recall = {precision} , {recall}")
+    print(f"precision, recall = {precision:.2f} , {recall:.2f}")
     print(f"extra alerts: {predicted - actual}")
 
 

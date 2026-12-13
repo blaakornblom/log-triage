@@ -52,7 +52,6 @@ def main(argv=None) -> int:
         ssh_top = parsing.top_offenders(lines, 5)
         sources.append(args.authlog.name)
     if args.winevents:
-        streams.append(parsing.load_win_events(args.winevents))
         sources.append(args.winevents.name)
         win = parsing.load_win_events(args.winevents)
         streams.append(win)
